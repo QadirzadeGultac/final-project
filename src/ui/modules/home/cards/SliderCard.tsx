@@ -1,4 +1,4 @@
-import { Card, Image, Button, Group } from "@mantine/core";
+import { Card, Image, Button } from "@mantine/core";
 import SliderVM from "@/ui/modules/home/cards/SliderVM";
 import rightIcon from "@/assets/right-arrow.svg";
 
@@ -13,10 +13,31 @@ const SliderCard = () => {
         justifyContent: "center",
       }}
     >
-      
-      <Card className="position relative">
+      <div
+        style={{
+          width: "1800px",
+          height: 290,
+          backgroundColor: "#fd0",
+          transform: "translateY(-50%) rotate(-33deg)",
+          position: "absolute", // absolute etməliyik
+          top: "39%", // mərkəzləşdiririk
+          left: "-15%",
+          zIndex: 0, // ən arxada olacaq
+        }}
+      ></div>
+      <Card
+        className="position relative"
+        style={{
+          position: "relative",
+          paddingLeft: 0,
+          backgroundColor: "transparent",
+          borderBlockColor: "none",
+          paddingTop: 20,
+          width: 1400, height: 795
+        }}
+      >
+        {/* Arxa div */}
         {/* Prev button */}
-        <Group>
         <Button
           variant="light"
           style={{
@@ -27,17 +48,14 @@ const SliderCard = () => {
             borderTopLeftRadius: 9999,
             backgroundColor: "#fd0",
             position: "absolute",
-            top: "51%",
-            left: 15,
+            top: "50%",
+            left: 0,
             transform: "translateY(-50%) rotate(180deg)",
+            zIndex: 10, // div-dən üstdə olacaq
           }}
           onClick={prev}
         >
-          <img
-            style={{ width: 28, height: 28 }}
-            src={rightIcon}
-            alt="left"
-          />
+          <img style={{ width: 28, height: 28 }} src={rightIcon} alt="left" />
         </Button>
 
         {/* Image */}
@@ -45,7 +63,7 @@ const SliderCard = () => {
           src={img}
           className="flex shadow-lg order-1"
           radius="20px"
-          style={{ width: 1400, height: 795 }}
+          style={{ zIndex: 5, position: "relative" }}
           alt="slide"
         />
 
@@ -60,24 +78,19 @@ const SliderCard = () => {
             textAlign: "start",
             backgroundColor: "#fd0",
             position: "absolute",
-            top: "51%",
+            top: "50%",
             right: 15,
             transform: "translateY(-50%)",
+            zIndex: 10, // div-dən üstdə olacaq
           }}
           onClick={next}
         >
           <img
-            style={{ width: 28, height: 28 }}
+            style={{ textAlign: "start", width: 28, height: 28 }}
             src={rightIcon}
             alt="right"
           />
         </Button>
-</Group>
-<Group>
-  <div className="w-1/2 bg-blue-400"></div>
-
-
-</Group>
       </Card>
     </div>
   );
