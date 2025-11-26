@@ -1,3 +1,11 @@
 {
-  "welcome": "Welcome"
+  "header":
+  {
+    "All_events": "All events",
+    "Consert": "Concert",
+    "Theatre": "Theatre",
+    "Kids": "Kids",
+    "Dream_Fest_2026": "Dream Fest 2026",
+    "Sport": "Sport"
+  }
 }

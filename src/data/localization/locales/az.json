@@ -1,3 +1,11 @@
 {
-  "welcome": "Xoş gəlmisiniz"
+  "header":
+  {
+    "All_events": "Bütün tədbirlər",
+    "Consert": "Konsert",
+    "Theatre": "Teatr",
+    "Kids": "Uşaqlar",
+    "Dream_Fest_2026": "Dream Fest 2026",
+    "Sport": "İdman"
+  }
 }

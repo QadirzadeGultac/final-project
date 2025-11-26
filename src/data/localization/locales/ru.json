@@ -1,3 +1,11 @@
 {
-  "welcome": "Добро пожаловать"
+  "header":
+  {
+    "All_events": "Все события",
+    "Consert": "Концерт",
+    "Theatre": "Театр",
+    "Kids": "Дети",
+    "Dream_Fest_2026": "Dream Fest 2026",
+    "Sport": "Спорт"
+  }
 }
